@@ -1,0 +1,119 @@
+Poker Hand #HD100001: Hold'em No Limit ($0.50/$1.00) - 2026/12/20 21:10:00
+Table 'RushAndCash1' 6-max Seat #3 is the button
+Seat 1: VillainA ($100.00 in chips)
+Seat 2: VillainB ($100.00 in chips)
+Seat 3: Hero ($100.00 in chips)
+Seat 4: VillainC ($100.00 in chips)
+Seat 5: VillainD ($100.00 in chips)
+Seat 6: VillainE ($100.00 in chips)
+VillainC: posts small blind $0.50
+VillainD: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Hero [As Kd]
+VillainE: folds
+VillainA: raises $2.50 to $3.00
+VillainB: folds
+Hero: raises $3.00 to $6.00
+VillainC: folds
+VillainD: folds
+VillainA: calls $3.00
+*** FLOP *** [Kh 9d 4c]
+VillainA: checks
+Hero: bets $6.00
+VillainA: raises $18.00 to $24.00
+Hero: raises $70.00 to $94.00 and is all-in
+VillainA: calls $70.00
+*** TURN *** [Kh 9d 4c] [2s]
+*** RIVER *** [Kh 9d 4c 2s] [7h]
+*** SHOWDOWN ***
+Hero: shows [As Kd]
+VillainA: shows [9s 9c]
+VillainA collected $199.50 from pot
+*** SUMMARY ***
+Total pot $199.50 | Rake $0.00
+Board [Kh 9d 4c 2s 7h]
+
+Poker Hand #HD100002: Hold'em No Limit ($0.50/$1.00) - 2026/12/20 21:15:00
+Table 'RushAndCash2' 6-max Seat #1 is the button
+Seat 1: VillainA ($100.00 in chips)
+Seat 2: Hero ($100.00 in chips)
+Seat 3: VillainB ($100.00 in chips)
+Hero: posts small blind $0.50
+VillainB: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Hero [Kh Jd]
+VillainA: raises $2.00 to $3.00
+VillainB: raises $9.00 to $12.00
+Hero: calls $11.50
+VillainA: folds
+*** FLOP *** [Jc 7d 2s]
+Hero: checks
+VillainB: bets $10.00
+Hero: calls $10.00
+*** TURN *** [Jc 7d 2s] [4h]
+Hero: checks
+VillainB: checks
+*** RIVER *** [Jc 7d 2s 4h] [8s]
+Hero: bets $60.00
+VillainB: calls $60.00
+*** SHOWDOWN ***
+Hero: shows [Kh Jd]
+VillainB: shows [As Ah]
+VillainB collected $167.00 from pot
+*** SUMMARY ***
+Total pot $167.00 | Rake $0.00
+Board [Jc 7d 2s 4h 8s]
+
+Poker Hand #HD100003: Hold'em No Limit ($0.50/$1.00) - 2026/12/20 21:20:00
+Table 'RushAndCash3' 6-max Seat #1 is the button
+Seat 1: Hero ($100.00 in chips)
+Seat 2: VillainA ($100.00 in chips)
+Seat 3: VillainB ($100.00 in chips)
+VillainA: posts small blind $0.50
+VillainB: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Hero [Ah Qd]
+Hero: raises $2.00 to $3.00
+VillainA: folds
+VillainB: calls $2.00
+*** FLOP *** [8h 8d 8c]
+VillainB: checks
+Hero: bets $4.00
+VillainB: calls $4.00
+*** TURN *** [8h 8d 8c] [3d]
+VillainB: checks
+Hero: bets $93.00 and is all-in
+VillainB: calls $93.00
+*** RIVER *** [8h 8d 8c 3d] [2c]
+*** SHOWDOWN ***
+Hero: shows [Ah Qd]
+VillainB: shows [Kc Ks]
+VillainB collected $200.50 from pot
+*** SUMMARY ***
+Total pot $200.50 | Rake $0.00
+Board [8h 8d 8c 3d 2c]
+
+Poker Hand #HD100004: Hold'em No Limit ($0.50/$1.00) - 2026/12/20 21:25:00
+Table 'RushAndCash4' 6-max Seat #2 is the button
+Seat 1: Hero ($100.00 in chips)
+Seat 2: VillainA ($100.00 in chips)
+Seat 3: VillainB ($100.00 in chips)
+VillainB: posts small blind $0.50
+Hero: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Hero [As Ac]
+VillainA: raises $2.00 to $3.00
+VillainB: folds
+Hero: raises $9.00 to $12.00
+VillainA: raises $88.00 to $100.00 and is all-in
+Hero: calls $88.00 and is all-in
+*** FLOP *** [Ts 9h 4d]
+*** TURN *** [Ts 9h 4d] [2c]
+*** RIVER *** [Ts 9h 4d 2c] [7s]
+*** SHOWDOWN ***
+Hero: shows [As Ac]
+VillainA: shows [Kh Ks]
+Hero collected $200.50 from pot
+*** SUMMARY ***
+Total pot $200.50 | Rake $0.00
+Board [Ts 9h 4d 2c 7s]

@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #020617;
+  color: #f1f5f9;
+  overflow-x: hidden;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
+
+/* Estilo da mesa de feltro */
+.poker-felt {
+  background: radial-gradient(ellipse at center, #166534 0%, #0f3d21 62%, #072011 100%);
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.55), 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Markdown do Coach IA */
+.coach-md h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #34d399;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+.coach-md h3:first-child {
+  margin-top: 0;
+}
+.coach-md p {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+  margin-bottom: 0.35rem;
+}
+.coach-md ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+.coach-md li {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+  margin-bottom: 0.2rem;
+}
+.coach-md strong {
+  color: #f8fafc;
+  font-weight: 700;
+}
+.coach-md code {
+  background: #1e293b;
+  color: #93c5fd;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.82rem;
+}
